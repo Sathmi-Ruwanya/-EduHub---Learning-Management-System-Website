@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - EduHub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav>
+        <ul>
+            <li><a href="index.html" class="logo">📚 EduHub</a></li>
+            <li style="flex: 1;"></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li class="nav-right">
+                <a href="profile.html">
+                    <div class="user-icon">JD</div>
+                </a>
+                <a href="login.html" class="btn btn-secondary">Logout</a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <!-- Header -->
+            <section style="background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+                            color: var(--white); padding: 3rem 2rem; border-radius: 8px; margin-bottom: 3rem;">
+                <h1 style="margin-bottom: 1rem;">Explore Our Courses</h1>
+                <p style="font-size: 1.1rem;">Choose from hundreds of courses in various categories</p>
+            </section>
+
+            <!-- Filter Section -->
+            <section style="margin-bottom: 2rem;">
+                <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                    <input type="text" placeholder="🔍 Search courses..." style="flex: 1; min-width: 250px;">
+                    <select style="padding: 0.8rem; border: 1px solid var(--border-color); border-radius: 4px;">
+                        <option>All Categories</option>
+                        <option>Programming</option>
+                        <option>Design</option>
+                        <option>Business</option>
+                        <option>Data Science</option>
+                    </select>
+                    <select style="padding: 0.8rem; border: 1px solid var(--border-color); border-radius: 4px;">
+                        <option>All Levels</option>
+                        <option>Beginner</option>
+                        <option>Intermediate</option>
+                        <option>Advanced</option>
+                    </select>
+                </div>
+            </section>
+
+            <!-- Courses Grid -->
+            <section>
+                <div class="course-list">
+                    <!-- Course Card 1 -->
+                    <div class="course-card">
+                        <div class="course-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            💻
+                        </div>
+                        <div class="course-content">
+                            <h3>Web Development Bootcamp</h3>
+                            <p style="color: var(--text-light); font-size: 0.9rem; margin-bottom: 0.5rem;">Instructor: John Smith</p>
+                            <div class="course-meta">
+                                <span>⭐ 4.8 (250)</span>
+                                <span>$49.99</span>
+                            </div>
+                            <p style="color: var(--text-light); font-size: 0.9rem; margin: 0.5rem 0;">Beginner • 40 hours</p>
+                            <a href="#" class="btn" style="width: 100%; text-align: center; margin-top: 1rem;">Enroll Now</a>
+                        </div>
+                    </div>
+
+                    <!-- Course Card 2 -->
+                    <div class="course-card">
+                        <div class="course-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                            📱
+                        </div>
+                        <div class="course-content">
+                            <h3>Mobile App Development</h3>
+                            <p style="color: var(--text-light); font-size: 0.9rem; margin-bottom: 0.5rem;">Instructor: Sarah Johnson</p>
+                            <div class="course-meta">
+                                <span>⭐ 4.9 (180)</span>
+                                <span>$59.99</span>
+                            </div>
+                            <p style="color: var(--text-light); font-size: 0.9rem; margin: 0.5rem 0;">Intermediate • 45 hours</p>
+                            <a href="#" class="btn" style="width: 100%; text-align: center; margin-top: 1rem;">Enroll Now</a>
+                        </div>
+                    </div>
+
+                    <!-- Course Card 3 -->
+                    <div class="course-card">
+                        <div class="course-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                            🐍
+                        </div>
+                        <div class="course-content">
+                            <h3>Python for Data Science</h3>
+                            <p style="color: var(--text-light); font-size: 0.9rem; margin-bottom: 0.5rem;">Instructor: Mike Davis</p>
+                            <div class="course-meta">
+                                <span>⭐ 4.7 (320)</span>
+                                <span>$54.99</span>
+                            </div>
+                            <p style="color: var(--text-light); font-size: 0.9rem; margin: 0.5rem 0;">Intermediate • 50 hours</p>
+                            <a href="#" class="btn" style="width: 100%; text-align: center; margin-top: 1rem;">Enroll Now</a>
+                        </div>
+                    </div>
+
+                    <!-- Course Card 4 -->
+                    <div class="course-card">
+                        <div class="course-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                            🎨
+                        </div>
+                        <div class="course-content">
+                            <h3>UI/UX Design Principles</h3>
+                            <p style="color: var(--text-light); font-size: 0.9rem; margin-bottom: 0.5rem;">Instructor: Emma Wilson</p>
+                            <div class="course-meta">
+                                <span>⭐ 4.6 (150)</span>
+                                <span>$44.99</span>
+                            </div>
+                            <p style="color: var(--text-light); font-size: 0.9rem; margin: 0.5rem 0;">Beginner • 35 hours</p>
+                            <a href="#" class="btn" style="width: 100%; text-align: center; margin-top: 1rem;">Enroll Now</a>
+                        </div>
+                    </div>
+
+                    <!-- Course Card 5 -->
+                    <div class="course-card">
+                        <div class="course-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                            💼
+                        </div>
+                        <div class="course-content">
+                            <h3>Business Strategy & Management</h3>
+                            <p style="color: var(--text-light); font-size: 0.9rem; margin-bottom: 0.5rem;">Instructor: Robert Brown</p>
+                            <div class="course-meta">
+                                <span>⭐ 4.5 (120)</span>
+                                <span>$39.99</span>
+                            </div>
+                            <p style="color: var(--text-light); font-size: 0.9rem; margin: 0.5rem 0;">Intermediate • 30 hours</p>
+                            <a href="#" class="btn" style="width: 100%; text-align: center; margin-top: 1rem;">Enroll Now</a>
+                        </div>
+                    </div>
+
+                    <!-- Course Card 6 -->
+                    <div class="course-card">
+                        <div class="course-image" style="background: linear-gradient(135deg, #ff9a56 0%, #ff6a88 100%);">
+                            📊
+                        </div>
+                        <div class="course-content">
+                            <h3>Advanced JavaScript</h3>
+                            <p style="color: var(--text-light); font-size: 0.9rem; margin-bottom: 0.5rem;">Instructor: Lisa Chen</p>
+                            <div class="course-meta">
+                                <span>⭐ 4.8 (290)</span>
+                                <span>$54.99</span>
+                            </div>
+                            <p style="color: var(--text-light); font-size: 0.9rem; margin: 0.5rem 0;">Advanced • 48 hours</p>
+                            <a href="#" class="btn" style="width: 100%; text-align: center; margin-top: 1rem;">Enroll Now</a>
+                        </div>
+                    </div>
+
+                    <!-- Course Card 7 -->
+                    <div class="course-card">
+                        <div class="course-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            🗄️
+                        </div>
+                        <div class="course-content">
+                            <h3>Database Design & SQL</h3>
+                            <p style="color: var(--text-light); font-size: 0.9rem; margin-bottom: 0.5rem;">Instructor: James Miller</p>
+                            <div class="course-meta">
+                                <span>⭐ 4.7 (200)</span>
+                                <span>$49.99</span>
+                            </div>
+                            <p style="color: var(--text-light); font-size: 0.9rem; margin: 0.5rem 0;">Intermediate • 42 hours</p>
+                            <a href="#" class="btn" style="width: 100%; text-align: center; margin-top: 1rem;">Enroll Now</a>
+                        </div>
+                    </div>
+
+                    <!-- Course Card 8 -->
+                    <div class="course-card">
+                        <div class="course-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                            🚀
+                        </div>
+                        <div class="course-content">
+                            <h3>DevOps & Cloud Computing</h3>
+                            <p style="color: var(--text-light); font-size: 0.9rem; margin-bottom: 0.5rem;">Instructor: Kevin Lee</p>
+                            <div class="course-meta">
+                                <span>⭐ 4.6 (170)</span>
+                                <span>$59.99</span>
+                            </div>
+                            <p style="color: var(--text-light); font-size: 0.9rem; margin: 0.5rem 0;">Advanced • 55 hours</p>
+                            <a href="#" class="btn" style="width: 100%; text-align: center; margin-top: 1rem;">Enroll Now</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Pagination -->
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="#" class="btn" style="margin: 0 0.5rem;">Previous</a>
+                <span style="margin: 0 0.5rem;">Page 1 of 5</span>
+                <a href="#" class="btn" style="margin: 0 0.5rem;">Next</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div>
+                <h4>About EduHub</h4>
+                <p>EduHub is a modern learning management system designed to provide quality education to students worldwide.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="dashboard.html">Dashboard</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="support.html">Help Center</a></li>
+                    <li><a href="support.html#contact-section">Contact Us</a></li>
+                    <li><a href="support.html#faq-section">FAQs</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Follow Us</h4>
+                <ul>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 EduHub. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

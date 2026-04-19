@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - EduHub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav>
+        <ul>
+            <li><a href="index.html" class="logo">📚 EduHub</a></li>
+            <li style="flex: 1;"></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li class="nav-right">
+                <a href="profile.html">
+                    <div class="user-icon">JD</div>
+                </a>
+                <a href="login.html" class="btn btn-secondary">Logout</a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <h1 style="color: var(--primary-color); margin-bottom: 2rem;">Settings</h1>
+
+            <div class="sidebar">
+                <!-- Sidebar Menu -->
+                <aside class="sidebar-menu">
+                    <ul>
+                        <li><a href="profile.html">👤 Profile Info</a></li>
+                        <li><a href="settings.html" class="active">⚙️ Settings</a></li>
+                        <li><a href="support.html">📞 Support</a></li>
+                        <li><a href="dashboard.html#progress-section">📈 Progress</a></li>
+                        <li><a href="dashboard.html#assignments">📝 Assignments</a></li>
+                    </ul>
+                </aside>
+
+                <!-- Main Content Area -->
+                <div>
+                    <div class="card" style="margin-bottom: 1.5rem;">
+                        <h3 style="color: var(--primary-color); margin-bottom: 1.25rem;">Account Preferences</h3>
+
+                        <div style="display: flex; justify-content: space-between; gap: 1rem; align-items: center; padding: 1rem 0; border-bottom: 1px solid var(--border-color);">
+                            <div>
+                                <p style="font-weight: 600; margin-bottom: 0.25rem;">Email Notifications</p>
+                                <p style="color: var(--text-light); font-size: 0.9rem;">Receive reminders for assignments and course updates.</p>
+                            </div>
+                            <input type="checkbox" checked style="width: 20px; height: 20px;">
+                        </div>
+
+                        <div style="display: flex; justify-content: space-between; gap: 1rem; align-items: center; padding: 1rem 0; border-bottom: 1px solid var(--border-color);">
+                            <div>
+                                <p style="font-weight: 600; margin-bottom: 0.25rem;">Push Notifications</p>
+                                <p style="color: var(--text-light); font-size: 0.9rem;">Get alerts for deadlines and forum replies.</p>
+                            </div>
+                            <input type="checkbox" style="width: 20px; height: 20px;">
+                        </div>
+
+                        <div style="display: flex; justify-content: space-between; gap: 1rem; align-items: center; padding: 1rem 0;">
+                            <div>
+                                <p style="font-weight: 600; margin-bottom: 0.25rem;">Dark Header Contrast</p>
+                                <p style="color: var(--text-light); font-size: 0.9rem;">Improve readability with enhanced header contrast.</p>
+                            </div>
+                            <input type="checkbox" checked style="width: 20px; height: 20px;">
+                        </div>
+                    </div>
+
+                    <div class="card" style="margin-bottom: 1.5rem;">
+                        <h3 style="color: var(--primary-color); margin-bottom: 1.25rem;">Security</h3>
+
+                        <div class="form-group">
+                            <label for="current-password">Current Password</label>
+                            <input id="current-password" type="password" placeholder="Enter current password">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="new-password">New Password</label>
+                            <input id="new-password" type="password" placeholder="Enter new password">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="confirm-password">Confirm New Password</label>
+                            <input id="confirm-password" type="password" placeholder="Confirm new password">
+                        </div>
+
+                        <button class="btn">Update Password</button>
+                    </div>
+
+                    <div class="card">
+                        <h3 style="color: var(--primary-color); margin-bottom: 1.25rem;">Learning Preferences</h3>
+
+                        <div class="form-group">
+                            <label for="language">Preferred Language</label>
+                            <select id="language">
+                                <option selected>English</option>
+                                <option>Spanish</option>
+                                <option>French</option>
+                                <option>German</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="study-goal">Weekly Study Goal (hours)</label>
+                            <input id="study-goal" type="number" min="1" max="40" value="8">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="timezone">Timezone</label>
+                            <select id="timezone">
+                                <option selected>UTC-08:00 Pacific Time</option>
+                                <option>UTC+00:00 London</option>
+                                <option>UTC+05:30 India</option>
+                                <option>UTC+08:00 Singapore</option>
+                            </select>
+                        </div>
+
+                        <button class="btn" style="margin-right: 0.5rem;">Save Preferences</button>
+                        <button class="btn btn-secondary">Reset</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div>
+                <h4>About EduHub</h4>
+                <p>EduHub is a modern learning management system designed to provide quality education to students worldwide.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="dashboard.html">Dashboard</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                    <li><a href="settings.html">Settings</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="support.html">Help Center</a></li>
+                    <li><a href="support.html#contact-section">Contact Us</a></li>
+                    <li><a href="support.html#faq-section">FAQs</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Follow Us</h4>
+                <ul>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 EduHub. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

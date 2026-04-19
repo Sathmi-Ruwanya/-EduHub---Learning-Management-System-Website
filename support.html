@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support - EduHub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav>
+        <ul>
+            <li><a href="index.html" class="logo">📚 EduHub</a></li>
+            <li style="flex: 1;"></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li class="nav-right">
+                <a href="profile.html">
+                    <div class="user-icon">JD</div>
+                </a>
+                <a href="login.html" class="btn btn-secondary">Logout</a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <section style="background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%); color: var(--white); padding: 2.5rem 2rem; border-radius: 8px; margin-bottom: 2rem;">
+                <h1 style="margin-bottom: 0.75rem;">Support Center</h1>
+                <p>Find answers quickly, contact our team, and get learning help whenever you need it.</p>
+            </section>
+
+            <div class="sidebar">
+                <!-- Sidebar Menu -->
+                <aside class="sidebar-menu">
+                    <ul>
+                        <li><a href="support.html" class="active">📞 Help Center</a></li>
+                        <li><a href="support.html#contact-section">✉️ Contact Us</a></li>
+                        <li><a href="support.html#faq-section">❓ FAQs</a></li>
+                        <li><a href="settings.html">⚙️ Settings</a></li>
+                        <li><a href="profile.html">👤 Profile</a></li>
+                    </ul>
+                </aside>
+
+                <!-- Main Content Area -->
+                <div>
+                    <div class="dashboard-grid" style="margin-bottom: 2rem;">
+                        <div class="card">
+                            <h3>Live Chat</h3>
+                            <p>Average response time: 3 minutes</p>
+                            <a href="#contact-section" class="btn">Start Chat</a>
+                        </div>
+                        <div class="card">
+                            <h3>Email Support</h3>
+                            <p>support@eduhub.com</p>
+                            <a href="#contact-section" class="btn">Send Message</a>
+                        </div>
+                        <div class="card">
+                            <h3>Knowledge Base</h3>
+                            <p>Guides for account, billing, and courses</p>
+                            <a href="#faq-section" class="btn">Read FAQs</a>
+                        </div>
+                    </div>
+
+                    <section id="contact-section" class="card" style="margin-bottom: 2rem;">
+                        <h3 style="color: var(--primary-color); margin-bottom: 1.25rem;">Contact Us</h3>
+                        <form>
+                            <div class="form-group">
+                                <label for="support-name">Full Name</label>
+                                <input id="support-name" type="text" placeholder="Enter your name">
+                            </div>
+                            <div class="form-group">
+                                <label for="support-email">Email</label>
+                                <input id="support-email" type="email" placeholder="Enter your email">
+                            </div>
+                            <div class="form-group">
+                                <label for="support-topic">Topic</label>
+                                <select id="support-topic">
+                                    <option selected>Technical Issue</option>
+                                    <option>Course Content</option>
+                                    <option>Billing</option>
+                                    <option>Account Access</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="support-message">Message</label>
+                                <textarea id="support-message" rows="5" placeholder="Describe your issue"></textarea>
+                            </div>
+                            <button type="submit" class="btn">Submit Ticket</button>
+                        </form>
+                    </section>
+
+                    <section id="faq-section" class="card">
+                        <h3 style="color: var(--primary-color); margin-bottom: 1.25rem;">Frequently Asked Questions</h3>
+
+                        <div style="padding: 1rem 0; border-bottom: 1px solid var(--border-color);">
+                            <p style="font-weight: 600; margin-bottom: 0.35rem;">How do I reset my password?</p>
+                            <p style="color: var(--text-light);">Open the login page and click "Forgot your password?" to receive a reset link by email.</p>
+                        </div>
+
+                        <div style="padding: 1rem 0; border-bottom: 1px solid var(--border-color);">
+                            <p style="font-weight: 600; margin-bottom: 0.35rem;">Where can I track my progress?</p>
+                            <p style="color: var(--text-light);">Go to your dashboard and open the Progress section to review completion and weekly activity.</p>
+                        </div>
+
+                        <div style="padding: 1rem 0; border-bottom: 1px solid var(--border-color);">
+                            <p style="font-weight: 600; margin-bottom: 0.35rem;">How do I download course certificates?</p>
+                            <p style="color: var(--text-light);">Visit your profile page, then open the Earned Certificates block and select the certificate link.</p>
+                        </div>
+
+                        <div style="padding: 1rem 0;">
+                            <p style="font-weight: 600; margin-bottom: 0.35rem;">How long does support take to respond?</p>
+                            <p style="color: var(--text-light);">Email tickets are typically answered within 24 hours on business days.</p>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div>
+                <h4>About EduHub</h4>
+                <p>EduHub is a modern learning management system designed to provide quality education to students worldwide.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="dashboard.html">Dashboard</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                    <li><a href="settings.html">Settings</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="support.html">Help Center</a></li>
+                    <li><a href="support.html#contact-section">Contact Us</a></li>
+                    <li><a href="support.html#faq-section">FAQs</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Follow Us</h4>
+                <ul>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 EduHub. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

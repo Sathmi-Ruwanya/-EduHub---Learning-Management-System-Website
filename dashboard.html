@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - EduHub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav>
+        <ul>
+            <li><a href="index.html" class="logo">📚 EduHub</a></li>
+            <li style="flex: 1;"></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li class="nav-right">
+                <a href="profile.html">
+                    <div class="user-icon">JD</div>
+                </a>
+                <a href="login.html" class="btn btn-secondary">Logout</a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <h1 style="color: var(--primary-color); margin-bottom: 2rem;">My Dashboard</h1>
+
+            <div class="sidebar">
+                <!-- Sidebar Menu -->
+                <aside class="sidebar-menu">
+                    <ul>
+                        <li><a href="dashboard.html" class="active">📊 Overview</a></li>
+                        <li><a href="#courses-section">📖 My Courses</a></li>
+                        <li><a href="#progress-section">📈 Progress</a></li>
+                        <li><a href="#assignments">📝 Assignments</a></li>
+                        <li><a href="profile.html">👤 Profile</a></li>
+                        <li><a href="settings.html">⚙️ Settings</a></li>
+                    </ul>
+                </aside>
+
+                <!-- Main Content Area -->
+                <div>
+                    <!-- Statistics Cards -->
+                    <div class="dashboard-grid">
+                        <div class="card">
+                            <h3>📚 Courses Enrolled</h3>
+                            <p style="font-size: 2.5rem; color: var(--secondary-color); font-weight: bold;">5</p>
+                            <p>Continue learning</p>
+                        </div>
+                        <div class="card">
+                            <h3>✅ Courses Completed</h3>
+                            <p style="font-size: 2.5rem; color: #27ae60; font-weight: bold;">2</p>
+                            <p>Keep it up!</p>
+                        </div>
+                        <div class="card">
+                            <h3>⏱️ Hours Learned</h3>
+                            <p style="font-size: 2.5rem; color: #f39c12; font-weight: bold;">45.5</p>
+                            <p>Total study time</p>
+                        </div>
+                    </div>
+
+                    <!-- Current Courses Section -->
+                    <section id="courses-section" style="margin-top: 3rem;">
+                        <h2 style="color: var(--primary-color); margin-bottom: 1.5rem;">My Current Courses</h2>
+                        <div class="course-list" style="grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));">
+                            <!-- Course 1 -->
+                            <div class="course-card">
+                                <div class="course-image">💻</div>
+                                <div class="course-content">
+                                    <h3>Web Development Fundamentals</h3>
+                                    <p style="color: var(--text-light); font-size: 0.9rem;">Instructor: John Smith</p>
+                                    <div class="course-meta">
+                                        <span>Module 5 of 10</span>
+                                        <span>50%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 50%;"></div>
+                                    </div>
+                                    <a href="#" class="btn" style="width: 100%; text-align: center; margin-top: 1rem;">Continue</a>
+                                </div>
+                            </div>
+
+                            <!-- Course 2 -->
+                            <div class="course-card">
+                                <div class="course-image">📱</div>
+                                <div class="course-content">
+                                    <h3>Mobile App Development</h3>
+                                    <p style="color: var(--text-light); font-size: 0.9rem;">Instructor: Sarah Johnson</p>
+                                    <div class="course-meta">
+                                        <span>Module 3 of 8</span>
+                                        <span>37%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 37%;"></div>
+                                    </div>
+                                    <a href="#" class="btn" style="width: 100%; text-align: center; margin-top: 1rem;">Continue</a>
+                                </div>
+                            </div>
+
+                            <!-- Course 3 -->
+                            <div class="course-card">
+                                <div class="course-image">🐍</div>
+                                <div class="course-content">
+                                    <h3>Python for Data Science</h3>
+                                    <p style="color: var(--text-light); font-size: 0.9rem;">Instructor: Mike Davis</p>
+                                    <div class="course-meta">
+                                        <span>Module 7 of 12</span>
+                                        <span>58%</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: 58%;"></div>
+                                    </div>
+                                    <a href="#" class="btn" style="width: 100%; text-align: center; margin-top: 1rem;">Continue</a>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Progress Section -->
+                    <section id="progress-section" style="margin-top: 3rem;">
+                        <h2 style="color: var(--primary-color); margin-bottom: 1.5rem;">Learning Progress</h2>
+
+                        <div class="progress-overview-grid">
+                            <div class="progress-overall-card">
+                                <h3>Overall Completion</h3>
+                                <div class="progress-ring" role="img" aria-label="Overall completion is 52 percent">
+                                    <span>52%</span>
+                                </div>
+                                <p style="color: var(--text-light); margin-top: 1rem;">You have completed 26 out of 50 total modules.</p>
+                            </div>
+
+                            <div class="progress-overall-card">
+                                <h3>Learning Streak</h3>
+                                <p style="font-size: 2.5rem; color: #16a085; font-weight: bold; line-height: 1;">12 days</p>
+                                <p style="color: var(--text-light); margin-top: 0.8rem;">Great consistency. Keep learning daily to hit your 30-day goal.</p>
+                            </div>
+                        </div>
+
+                        <div class="progress-overall-card" style="margin-top: 1.5rem;">
+                            <h3 style="margin-bottom: 1rem;">Course-wise Progress</h3>
+
+                            <div class="progress-row">
+                                <div class="progress-row-header">
+                                    <span>Web Development Fundamentals</span>
+                                    <strong>50%</strong>
+                                </div>
+                                <div class="progress-track"><div class="progress-track-fill" style="width: 50%;"></div></div>
+                            </div>
+
+                            <div class="progress-row">
+                                <div class="progress-row-header">
+                                    <span>Mobile App Development</span>
+                                    <strong>37%</strong>
+                                </div>
+                                <div class="progress-track"><div class="progress-track-fill" style="width: 37%;"></div></div>
+                            </div>
+
+                            <div class="progress-row">
+                                <div class="progress-row-header">
+                                    <span>Python for Data Science</span>
+                                    <strong>58%</strong>
+                                </div>
+                                <div class="progress-track"><div class="progress-track-fill" style="width: 58%;"></div></div>
+                            </div>
+
+                            <div class="progress-row">
+                                <div class="progress-row-header">
+                                    <span>Database Design & SQL</span>
+                                    <strong>62%</strong>
+                                </div>
+                                <div class="progress-track"><div class="progress-track-fill" style="width: 62%;"></div></div>
+                            </div>
+                        </div>
+
+                        <div class="progress-overall-card" style="margin-top: 1.5rem;">
+                            <h3 style="margin-bottom: 1rem;">Weekly Study Activity</h3>
+                            <div class="activity-chart" aria-label="Hours studied in the last week">
+                                <div class="activity-bar-wrap">
+                                    <div class="activity-bar" style="height: 38%;"></div>
+                                    <small>Mon</small>
+                                </div>
+                                <div class="activity-bar-wrap">
+                                    <div class="activity-bar" style="height: 52%;"></div>
+                                    <small>Tue</small>
+                                </div>
+                                <div class="activity-bar-wrap">
+                                    <div class="activity-bar" style="height: 67%;"></div>
+                                    <small>Wed</small>
+                                </div>
+                                <div class="activity-bar-wrap">
+                                    <div class="activity-bar" style="height: 45%;"></div>
+                                    <small>Thu</small>
+                                </div>
+                                <div class="activity-bar-wrap">
+                                    <div class="activity-bar" style="height: 80%;"></div>
+                                    <small>Fri</small>
+                                </div>
+                                <div class="activity-bar-wrap">
+                                    <div class="activity-bar" style="height: 58%;"></div>
+                                    <small>Sat</small>
+                                </div>
+                                <div class="activity-bar-wrap">
+                                    <div class="activity-bar" style="height: 42%;"></div>
+                                    <small>Sun</small>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Assignments Section -->
+                    <section id="assignments" style="margin-top: 3rem;">
+                        <h2 style="color: var(--primary-color); margin-bottom: 1.5rem;">Upcoming Assignments</h2>
+                        <div style="background: var(--white); border-radius: 8px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+                            <table style="width: 100%; border-collapse: collapse;">
+                                <thead style="background-color: var(--light-bg);">
+                                    <tr>
+                                        <th style="padding: 1rem; text-align: left; border-bottom: 1px solid var(--border-color);">Assignment</th>
+                                        <th style="padding: 1rem; text-align: left; border-bottom: 1px solid var(--border-color);">Course</th>
+                                        <th style="padding: 1rem; text-align: left; border-bottom: 1px solid var(--border-color);">Due Date</th>
+                                        <th style="padding: 1rem; text-align: left; border-bottom: 1px solid var(--border-color);">Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr style="border-bottom: 1px solid var(--border-color);">
+                                        <td style="padding: 1rem;">CSS Styling Project</td>
+                                        <td style="padding: 1rem;">Web Development</td>
+                                        <td style="padding: 1rem;">Jan 5, 2025</td>
+                                        <td style="padding: 1rem;"><span style="background-color: #f39c12; color: white; padding: 0.3rem 0.8rem; border-radius: 4px; font-size: 0.85rem;">Pending</span></td>
+                                    </tr>
+                                    <tr style="border-bottom: 1px solid var(--border-color);">
+                                        <td style="padding: 1rem;">API Integration Task</td>
+                                        <td style="padding: 1rem;">Mobile App Dev</td>
+                                        <td style="padding: 1rem;">Jan 10, 2025</td>
+                                        <td style="padding: 1rem;"><span style="background-color: #f39c12; color: white; padding: 0.3rem 0.8rem; border-radius: 4px; font-size: 0.85rem;">Pending</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td style="padding: 1rem;">Data Analysis Report</td>
+                                        <td style="padding: 1rem;">Python Data Science</td>
+                                        <td style="padding: 1rem;">Jan 15, 2025</td>
+                                        <td style="padding: 1rem;"><span style="background-color: #f39c12; color: white; padding: 0.3rem 0.8rem; border-radius: 4px; font-size: 0.85rem;">Pending</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div>
+                <h4>About EduHub</h4>
+                <p>EduHub is a modern learning management system designed to provide quality education to students worldwide.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="dashboard.html">Dashboard</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="support.html">Help Center</a></li>
+                    <li><a href="support.html#contact-section">Contact Us</a></li>
+                    <li><a href="support.html#faq-section">FAQs</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Follow Us</h4>
+                <ul>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 EduHub. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
