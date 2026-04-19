@@ -2,6 +2,8 @@
 
 A modern, responsive Learning Management System (LMS) built with pure HTML and CSS.
 
+https://youtu.be/1dOgkJ-8LT0
+
 ## Project Overview
 
 EduHub is a complete LMS website featuring a professional interface with multiple pages for course management, user dashboards, and profile management. The design is clean, modern, and fully responsive across all devices.
